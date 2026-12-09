@@ -6,7 +6,7 @@
   "description": "Personal website of Aliasgher Nooruddin — software engineer and product builder",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node prerender.mjs",
+    "build": "vite build && node prerender.mjs && node publish-pages.mjs",
     "preview": "vite preview"
   },
   "repository": {

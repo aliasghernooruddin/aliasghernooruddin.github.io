@@ -1,6 +1,8 @@
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
-import { about, approach, focus, interests } from "../data/content";
+import { about, approach, focus, interests, products } from "../data/content";
+
+const invitease = products.find((product) => product.name === "Invitease");
 
 export default function About() {
   return (
@@ -26,7 +28,17 @@ export default function About() {
                     : "text-lg leading-relaxed text-ink-muted"
                 }
               >
-                {paragraph}
+                {paragraph.split(/(Invitease)/).map((part, index) =>
+                  part === invitease.name ? (
+                    <a
+                      key={index}
+                      href={invitease.url}
+                      className="text-accent underline underline-offset-4"
+                    >
+                      {part}
+                    </a>
+                  ) : part,
+                )}
               </Reveal>
             ))}
           </div>

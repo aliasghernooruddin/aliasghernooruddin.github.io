@@ -1,3 +1,4 @@
+import { writing } from "../data/writing";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import { products } from "../data/content";
@@ -67,6 +68,12 @@ export default function Products() {
                   ))}
                 </ul>
 
+                <a
+                  href={writing.find((page) => page.product === product.name).path}
+                  className="mb-6 text-sm font-semibold text-accent underline underline-offset-4"
+                >
+                  Read the {product.name} case study →
+                </a>
                 {product.links?.length > 0 && (
                   <div className="mt-auto flex flex-wrap items-center gap-5 border-t border-border pt-7">
                     <span className="font-serif text-sm italic text-ink-faint">
@@ -98,6 +105,17 @@ export default function Products() {
                 )}
               </article>
             </Reveal>
+          ))}
+        </div>
+        <div id="writing" className="mt-24 scroll-mt-24">
+          <SectionHeading label="Writing" title="Engineering notes" />
+          {writing.filter((page) => !page.product).map((page) => (
+            <a key={page.path} href={page.path} className="group block border-t border-border py-7">
+              <h3 className="font-display text-2xl font-semibold group-hover:text-accent">
+                {page.title} →
+              </h3>
+              <p className="mt-3 max-w-2xl leading-relaxed text-ink-muted">{page.intro}</p>
+            </a>
           ))}
         </div>
       </div>

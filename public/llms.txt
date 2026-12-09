@@ -14,3 +14,10 @@ At SWVL, he builds backend services for ride matching, fare calculation, and arr
 - [Official portfolio](https://aliasghernooruddin.com/): Work history, technical expertise, and contact details.
 - [LinkedIn](https://www.linkedin.com/in/aliasgher-nooruddin/)
 - [GitHub](https://github.com/aliasghernooruddin)
+
+## Case studies and engineering notes
+
+- [Invitease: one invitation, several guests](https://aliasghernooruddin.com/case-studies/invitease/): A couple sends one WhatsApp invitation to a family of four. Three people plan to attend. What should the host see?
+- [QuotelyPro: from a client quote to a paid invoice](https://aliasghernooruddin.com/case-studies/quotelypro/): I built QuotelyPro for freelancers and small teams who agree on a price in one conversation and collect payment in another.
+- [Why a WhatsApp read receipt can’t answer an RSVP](https://aliasghernooruddin.com/writing/whatsapp-delivery-and-rsvps/): A guest can read an invitation on Monday, decline on Tuesday and still receive a delayed delivery update on Wednesday. Which status should appear in the host’s dashboard?
+- [Finding soft 404s in a React single-page app](https://aliasghernooruddin.com/writing/spa-soft-404/): A missing URL can show a convincing error page while the server reports success. I check the first HTTP response before I start debugging the React router.
