@@ -1,6 +1,6 @@
 # Aliasgher Nooruddin
 
-> Aliasgher Nooruddin is an AI-first engineer based in Karachi, Pakistan. He has 8+ years of software engineering experience and currently works as a Senior Software Engineer II at SWVL.
+> Aliasgher Nooruddin is a software engineer based in Karachi, Pakistan. He has 8+ years of software engineering experience and currently works as a Senior Software Engineer II at SWVL.
 
 At SWVL, he builds backend services for ride matching, fare calculation, and arrival time estimates. His work also covers SaaS development, LLM integrations, and WhatsApp automation.
 

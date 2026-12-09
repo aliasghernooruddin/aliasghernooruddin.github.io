@@ -1,11 +1,11 @@
 export const site = {
   name: "Aliasgher Nooruddin",
   shortName: "Aliasgher",
-  title: "Senior Software Engineer · AI-first product builder",
+  title: "Senior Software Engineer · SaaS founder",
   headline:
-    "I’m Aliasgher Nooruddin, an AI-first engineer building SaaS products.",
+    "I’m Aliasgher Nooruddin, a Senior Software Engineer who builds scalable systems and SaaS products.",
   subheadline:
-    "I’m a Senior Software Engineer II at SWVL with 8+ years of experience. I’ve built two SaaS products, Invitease and QuotelyPro.",
+    "At SWVL, I build backend services for ride matching, fares, and arrival estimates. I also founded Invitease and QuotelyPro.",
   email: "aliasghernooruddin@gmail.com",
   phone: "[redacted]",
   links: {
@@ -22,7 +22,7 @@ export const site = {
 export const about = [
   "At SWVL, I build backend services for ride matching, fare calculation, and arrival time estimates.",
   "I’m also the founder and developer of Invitease. I’m building it to help hosts send personalized WhatsApp invitations, track RSVPs, and remind guests before an event. My other product, QuotelyPro, helps small businesses turn quotes into invoices and track payments.",
-  "As an AI-first engineer, I use AI to write and test code while keeping product decisions and system design in my hands.",
+  "I use AI to write and test code while keeping product decisions and system design in my hands.",
 ];
 
 export const expertise = [

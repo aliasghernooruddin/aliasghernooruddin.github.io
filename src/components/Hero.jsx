@@ -5,7 +5,7 @@ const headlineWords = site.headline.split(" ");
 
 const stats = [
   { value: "8+ yrs", label: "Engineering experience" },
-  { value: "SWVL", label: "Currently building at" },
+  { value: "30%", label: "Lower inter-service latency at SWVL" },
   { value: "2", label: "SaaS products shipped" },
 ];
 
@@ -64,6 +64,10 @@ export default function Hero() {
                   →
                 </span>
               </a>
+              <a href="/Aliasgher-Nooruddin-Senior-Software-Engineer.pdf" download
+                className="link-underline text-sm font-semibold text-ink">
+                Download résumé
+              </a>
               <a
                 href="#contact"
                 className="link-underline text-sm font-semibold text-ink"
@@ -80,10 +84,10 @@ export default function Hero() {
           >
             <div className="absolute -inset-3 -z-10 rounded-[1.75rem] bg-accent-soft/70 blur-xl transition-opacity duration-500 group-hover:opacity-100 opacity-70" />
             <img
-              src="/aliasgher-nooruddin.jpeg"
+              src="/profile.jpeg"
               alt={`${site.name} — portrait`}
-              width={300}
-              height={360}
+              width={2048}
+              height={2048}
               className="h-64 w-56 rounded-[1.5rem] border border-surface-raised object-cover shadow-[0_24px_60px_-24px_rgba(27,26,23,0.4)] transition-transform duration-700 sm:h-72 sm:w-64"
             />
             <figcaption className="mt-4 flex items-center gap-2 text-sm">

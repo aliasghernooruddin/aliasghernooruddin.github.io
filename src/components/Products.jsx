@@ -39,6 +39,16 @@ export default function Products() {
                   </span>
                 </div>
 
+                <figure className="mb-6">
+                  <a href={`/${product.name.toLowerCase()}.png`}>
+                    <img loading="lazy" className="aspect-video w-full rounded-xl border border-border bg-[#f6f7fb] object-contain"
+                      src={`/${product.name.toLowerCase()}.png`}
+                      alt={product.name === "Invitease" ? "Three Invitease wedding invitation designs" : "QuotelyPro dashboard with sample data"} />
+                  </a>
+                  <figcaption className="mt-2 text-xs text-ink-muted">
+                    {product.name === "Invitease" ? "Wedding invitation previews" : "Dashboard with sample data"}
+                  </figcaption>
+                </figure>
                 <p className="leading-relaxed text-ink-muted">
                   {product.description}
                 </p>
@@ -70,7 +80,7 @@ export default function Products() {
 
                 <a
                   href={writing.find((page) => page.product === product.name).path}
-                  className="mb-6 text-sm font-semibold text-accent underline underline-offset-4"
+                  className="my-6 text-sm font-semibold text-accent underline underline-offset-4"
                 >
                   Read the {product.name} case study →
                 </a>
