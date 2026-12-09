@@ -1,10 +1,10 @@
 import { site } from "../data/content";
-import profilePhoto from "../logo.jpeg";
+
 
 const headlineWords = site.headline.split(" ");
 
 const stats = [
-  { value: "7+ yrs", label: "Engineering experience" },
+  { value: "8+ yrs", label: "Engineering experience" },
   { value: "SWVL", label: "Currently building at" },
   { value: "2", label: "SaaS products shipped" },
 ];
@@ -80,7 +80,7 @@ export default function Hero() {
           >
             <div className="absolute -inset-3 -z-10 rounded-[1.75rem] bg-accent-soft/70 blur-xl transition-opacity duration-500 group-hover:opacity-100 opacity-70" />
             <img
-              src={profilePhoto}
+              src="/aliasgher-nooruddin.jpeg"
               alt={`${site.name} — portrait`}
               width={300}
               height={360}

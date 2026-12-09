@@ -1,11 +1,11 @@
 export const site = {
   name: "Aliasgher Nooruddin",
   shortName: "Aliasgher",
-  title: "Software Engineer & Product Builder",
+  title: "Senior Software Engineer · AI-first product builder",
   headline:
-    "Building AI-powered products, SaaS platforms, and automation solutions that help businesses grow.",
+    "I’m Aliasgher Nooruddin, an AI-first engineer building SaaS products.",
   subheadline:
-    "Senior software engineer with ~7 years of experience across the full product lifecycle — from architecture and development to deployment and growth.",
+    "I’m a Senior Software Engineer II at SWVL with 8+ years of experience. I’ve built two SaaS products, Invitease and QuotelyPro.",
   email: "aliasghernooruddin@gmail.com",
   phone: "[redacted]",
   links: {
@@ -20,9 +20,9 @@ export const site = {
 };
 
 export const about = [
-  "I'm a software engineer and product builder who develops scalable web applications, SaaS platforms, AI-powered solutions, and business automation systems.",
-  "My expertise spans the full product lifecycle — from idea validation and architecture design to development, deployment, and growth. I enjoy building products that solve real business problems and scale efficiently.",
-  "I think from both engineering and founder perspectives, focusing on practical, revenue-generating products rather than hype.",
+  "At SWVL, I build backend services for ride matching, fare calculation, and arrival time estimates.",
+  "I’m also the founder and developer of Invitease. I’m building it to help hosts send personalized WhatsApp invitations, track RSVPs, and remind guests before an event. My other product, QuotelyPro, helps small businesses turn quotes into invoices and track payments.",
+  "As an AI-first engineer, I use AI to write and test code while keeping product decisions and system design in my hands.",
 ];
 
 export const expertise = [
@@ -87,15 +87,15 @@ export const products = [
   {
     name: "Invitease",
     url: "https://invitease.co",
-    tagline: "Event invitations & business messaging",
-    role: "Backend · WhatsApp · Cloud infrastructure",
+    tagline: "Digital invitations & RSVP tracking",
+    role: "Founder · Full-stack developer",
     description:
-      "Event invitation and business messaging product with WhatsApp integration, Cloud API implementation, and scalable backend infrastructure for high-volume messaging workflows.",
+      "Hosts can import a guest list, send each guest a personal invitation through WhatsApp, and see who’s coming. Automated reminders help them follow up with guests who haven’t replied.",
     highlights: [
       "WhatsApp Cloud API",
-      "Business messaging workflows",
-      "Backend infrastructure",
-      "Cloud deployment",
+      "Personalized invitations",
+      "RSVP tracking",
+      "Automated reminders",
     ],
     year: "2026",
     links: [{ label: "invitease.co", href: "https://invitease.co" }],

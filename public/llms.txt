@@ -1,0 +1,16 @@
+# Aliasgher Nooruddin
+
+> Aliasgher Nooruddin is an AI-first engineer based in Karachi, Pakistan. He has 8+ years of software engineering experience and currently works as a Senior Software Engineer II at SWVL.
+
+At SWVL, he builds backend services for ride matching, fare calculation, and arrival time estimates. His work also covers SaaS development, LLM integrations, and WhatsApp automation.
+
+## Products founded and built by Aliasgher
+
+- [Invitease](https://invitease.co/): Personalized WhatsApp invitations, RSVP tracking, and automated event reminders.
+- [QuotelyPro](https://quotelypro.com/): Quotes, invoices, and payment tracking for freelancers and small businesses.
+
+## Professional profiles
+
+- [Official portfolio](https://aliasghernooruddin.com/): Work history, technical expertise, and contact details.
+- [LinkedIn](https://www.linkedin.com/in/aliasgher-nooruddin/)
+- [GitHub](https://github.com/aliasghernooruddin)

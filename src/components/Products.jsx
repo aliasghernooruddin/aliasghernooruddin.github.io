@@ -9,8 +9,8 @@ export default function Products() {
         <SectionHeading
           index="04"
           label="Selected work"
-          title="Shipped products, not just frameworks"
-          description="Real platforms in production — from invoicing SaaS to WhatsApp-powered business messaging."
+          title="Two SaaS products I’ve built"
+          description="QuotelyPro helps businesses get paid. Invitease helps hosts manage their guest lists."
         />
 
         <div className="grid gap-7 lg:grid-cols-2">
