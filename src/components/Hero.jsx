@@ -84,7 +84,7 @@ export default function Hero() {
               alt={`${site.name} — portrait`}
               width={300}
               height={360}
-              className="h-64 w-56 rounded-[1.5rem] border border-surface-raised object-cover shadow-[0_24px_60px_-24px_rgba(27,26,23,0.4)] grayscale transition-all duration-700 group-hover:grayscale-0 sm:h-72 sm:w-64"
+              className="h-64 w-56 rounded-[1.5rem] border border-surface-raised object-cover shadow-[0_24px_60px_-24px_rgba(27,26,23,0.4)] transition-transform duration-700 sm:h-72 sm:w-64"
             />
             <figcaption className="mt-4 flex items-center gap-2 text-sm">
               <span className="font-display font-semibold text-ink">
