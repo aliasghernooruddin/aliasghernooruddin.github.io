@@ -79,18 +79,17 @@ export default function Hero() {
 
           {/* Portrait */}
           <figure
-            className="rise group relative mx-auto w-fit lg:mx-0"
+            className="rise mx-auto w-fit lg:mx-0"
             style={{ animationDelay: `${180 + headlineWords.length * 45 + 160}ms` }}
           >
-            <div className="absolute -inset-3 -z-10 rounded-[1.75rem] bg-accent-soft/70 blur-xl transition-opacity duration-500 group-hover:opacity-100 opacity-70" />
             <img
               src="/profile.jpeg"
               alt={`${site.name} — portrait`}
               width={2048}
               height={2048}
-              className="h-64 w-56 rounded-[1.5rem] border border-surface-raised object-cover shadow-[0_24px_60px_-24px_rgba(27,26,23,0.4)] transition-transform duration-700 sm:h-72 sm:w-64"
+              className="aspect-square w-56 rounded-full object-cover sm:w-64"
             />
-            <figcaption className="mt-4 flex items-center gap-2 text-sm">
+            <figcaption className="mt-4 flex items-center justify-center gap-2 text-sm">
               <span className="font-display font-semibold text-ink">
                 {site.name}
               </span>
