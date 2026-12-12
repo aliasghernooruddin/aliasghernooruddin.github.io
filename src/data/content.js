@@ -5,7 +5,7 @@ export const site = {
   headline:
     "I’m Aliasgher Nooruddin, an AI-first Senior Software Engineer who builds LLM-powered products and scalable systems.",
   subheadline:
-    "At SWVL, I build backend services for ride matching, fares, and arrival estimates. I also founded Invitease and QuotelyPro, and I build with large language models (LLMs) every day.",
+    "At SWVL, I build backend services for ride matching, fares, and arrival estimates. I founded Invitease and co-founded QuotelyPro, and I build with large language models (LLMs) every day.",
   email: "aliasghernooruddin@gmail.com",
   phone: "[redacted]",
   links: {
@@ -21,7 +21,7 @@ export const site = {
 
 export const about = [
   "At SWVL, I build backend services for ride matching, fare calculation, and arrival time estimates.",
-  "I’m also the founder and developer of Invitease. I’m building it to help hosts send personalized WhatsApp invitations, track RSVPs, and remind guests before an event. My other product, QuotelyPro, helps small businesses turn quotes into invoices and track payments.",
+  "I’m also the founder and developer of Invitease. I’m building it to help hosts send personalized WhatsApp invitations, track RSVPs, and remind guests before an event. I also co-founded QuotelyPro, which helps small businesses turn quotes into invoices and track payments.",
   "I work AI-first: I integrate LLMs into products and use AI to write and test code, while keeping product decisions and system design in my hands.",
 ];
 
@@ -64,7 +64,7 @@ export const products = [
     name: "QuotelyPro",
     url: "https://quotelypro.com",
     tagline: "Quotation & invoicing for modern businesses",
-    role: "Founder · Product Builder · Full-stack",
+    role: "Co-founder · Product Builder · Full-stack",
     description:
       "A modern quotation and invoicing platform for freelancers, agencies, and small businesses. Generate professional quotes and invoices, manage clients, track payments, and share documents instantly via WhatsApp, email, or PDF.",
     highlights: [

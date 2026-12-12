@@ -1,4 +1,5 @@
 import { analytics } from "./analytics.mjs";
+import { execFileSync } from "node:child_process";
 import { mkdir, writeFile } from "node:fs/promises";
 import { writing } from "./src/data/writing.js";
 import { products, site } from "./src/data/content.js";
@@ -69,3 +70,22 @@ ${product?.name === "Invitease" ? `<h2>What hosts said</h2>
 ${product ? `<p><a href="${product.url}">Visit ${product.name} ↗</a></p>` : ""}
 </article></main><footer>Read next · <a href="${related.path}">${escape(related.title)}</a></footer></body></html>`);
 }
+
+// Sitemap: each page's lastmod is the date of the last commit that touched its sources.
+// CI must check out full history (fetch-depth: 0); a shallow clone falls back to the build time.
+const lastCommit = paths => {
+  try {
+    return execFileSync("git", ["log", "-1", "--format=%cI", "--", ...paths], { encoding: "utf8" }).trim() || new Date().toISOString();
+  } catch {
+    return new Date().toISOString();
+  }
+};
+const sitemapPages = [
+  { path: "/", sources: ["index.html", "src", "public/llms.txt"] },
+  ...writing.map(page => ({ path: page.path, sources: ["src/data/writing.js", "src/data/content.js", "publish-pages.mjs"] })),
+];
+await writeFile("dist/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapPages.map(page => `  <url><loc>${origin + page.path}</loc><lastmod>${lastCommit(page.sources)}</lastmod></url>`).join("\n")}
+</urlset>
+`);

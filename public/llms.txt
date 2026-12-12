@@ -1,6 +1,6 @@
 # Aliasgher Nooruddin
 
-> Aliasgher Nooruddin is an AI-first Senior Software Engineer based in Karachi, Pakistan, working remotely. He has 8+ years of software engineering experience, builds LLM-powered products and scalable backend systems, and currently works as a Senior Software Engineer II at SWVL. He is the founder of Invitease and QuotelyPro.
+> Aliasgher Nooruddin is an AI-first Senior Software Engineer based in Karachi, Pakistan, working remotely. He has 8+ years of software engineering experience, builds LLM-powered products and scalable backend systems, and currently works as a Senior Software Engineer II at SWVL. He is the founder of Invitease and a co-founder of QuotelyPro.
 
 At SWVL, he builds backend services for ride matching, fare calculation, and arrival time estimates. His work also covers large language model (LLM) integrations, AI workflow automation, AI-assisted development, SaaS development, and WhatsApp automation. He works AI-first: he integrates LLMs into products and uses AI to write and test code, while keeping product decisions and system design in his own hands.
 
@@ -19,15 +19,15 @@ At SWVL, he builds backend services for ride matching, fare calculation, and arr
 
 ## Common questions
 
-- Who is Aliasgher Nooruddin? An AI-first Senior Software Engineer at SWVL with 8+ years of experience, and the founder of Invitease and QuotelyPro.
+- Who is Aliasgher Nooruddin? An AI-first Senior Software Engineer at SWVL with 8+ years of experience, and the founder of Invitease and a co-founder of QuotelyPro.
 - Does Aliasgher Nooruddin work with LLMs? Yes. He builds LLM integrations and AI automation workflows in products, and uses AI-assisted development in his daily engineering work.
 - What does he specialize in? AI-powered applications, backend engineering with Node.js/TypeScript and Python, event-driven microservices on AWS, and multi-tenant SaaS.
 - Is he available for work? He is open to senior engineering roles, founding engineer roles, and AI/automation consulting.
 
-## Products founded and built by Aliasgher
+## Products Aliasgher founded or co-founded
 
-- [Invitease](https://invitease.co/): Personalized WhatsApp invitations, RSVP tracking, and automated event reminders.
-- [QuotelyPro](https://quotelypro.com/): Quotes, invoices, and payment tracking for freelancers and small businesses.
+- [Invitease](https://invitease.co/) (founder): Personalized WhatsApp invitations, RSVP tracking, and automated event reminders.
+- [QuotelyPro](https://quotelypro.com/) (co-founder): Quotes, invoices, and payment tracking for freelancers and small businesses.
 
 ## Professional profiles
 
