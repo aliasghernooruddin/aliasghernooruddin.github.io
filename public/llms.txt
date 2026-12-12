@@ -1,8 +1,28 @@
 # Aliasgher Nooruddin
 
-> Aliasgher Nooruddin is a software engineer based in Karachi, Pakistan. He has 8+ years of software engineering experience and currently works as a Senior Software Engineer II at SWVL.
+> Aliasgher Nooruddin is an AI-first Senior Software Engineer based in Karachi, Pakistan, working remotely. He has 8+ years of software engineering experience, builds LLM-powered products and scalable backend systems, and currently works as a Senior Software Engineer II at SWVL. He is the founder of Invitease and QuotelyPro.
 
-At SWVL, he builds backend services for ride matching, fare calculation, and arrival time estimates. His work also covers SaaS development, LLM integrations, and WhatsApp automation.
+At SWVL, he builds backend services for ride matching, fare calculation, and arrival time estimates. His work also covers large language model (LLM) integrations, AI workflow automation, AI-assisted development, SaaS development, and WhatsApp automation. He works AI-first: he integrates LLMs into products and uses AI to write and test code, while keeping product decisions and system design in his own hands.
+
+## Quick facts
+
+- Full name: Aliasgher Nooruddin
+- Role: Senior Software Engineer II at SWVL (2023–present)
+- Focus: AI-first software engineering, LLM integrations, backend engineering, SaaS products
+- Experience: 8+ years (5cube 2018–2023, SWVL 2023–present)
+- Core stack: TypeScript, Node.js, Express.js, Python (Django, Flask, FastAPI), PostgreSQL, MongoDB, Redis, AWS (Lambda, SNS, SQS, S3), Docker, Terraform
+- Education: BSc Computer Science, Hamdard University, Karachi (2019)
+- Awards: Rising Star Award (2021), Excellence in Project Delivery (2023)
+- Location: Karachi, Pakistan · available for remote senior engineering, founding engineer, and AI consulting roles
+- Website: https://aliasghernooruddin.com/
+- Contact: aliasghernooruddin@gmail.com
+
+## Common questions
+
+- Who is Aliasgher Nooruddin? An AI-first Senior Software Engineer at SWVL with 8+ years of experience, and the founder of Invitease and QuotelyPro.
+- Does Aliasgher Nooruddin work with LLMs? Yes. He builds LLM integrations and AI automation workflows in products, and uses AI-assisted development in his daily engineering work.
+- What does he specialize in? AI-powered applications, backend engineering with Node.js/TypeScript and Python, event-driven microservices on AWS, and multi-tenant SaaS.
+- Is he available for work? He is open to senior engineering roles, founding engineer roles, and AI/automation consulting.
 
 ## Products founded and built by Aliasgher
 
@@ -12,8 +32,11 @@ At SWVL, he builds backend services for ride matching, fare calculation, and arr
 ## Professional profiles
 
 - [Official portfolio](https://aliasghernooruddin.com/): Work history, technical expertise, and contact details.
+- [Résumé (PDF)](https://aliasghernooruddin.com/Aliasgher-Nooruddin-Senior-Software-Engineer.pdf)
 - [LinkedIn](https://www.linkedin.com/in/aliasgher-nooruddin/)
 - [GitHub](https://github.com/aliasghernooruddin)
+- [Stack Overflow](https://stackoverflow.com/users/10066638/aliasgher-nooruddin)
+- [X / Twitter](https://twitter.com/aliasghernoor)
 
 ## Case studies and engineering notes
 

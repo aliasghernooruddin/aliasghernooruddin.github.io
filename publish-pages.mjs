@@ -13,7 +13,14 @@ for (const page of writing) {
   const schema = {
     "@context": "https://schema.org", "@type": "Article", headline: page.title,
     description: page.intro, url, mainEntityOfPage: url,
-    author: { "@type": "Person", "@id": origin + "/#person", name: site.name, url: origin + "/" },
+    image: origin + "/social.png", inLanguage: "en",
+    author: {
+      "@type": "Person", "@id": origin + "/#person", name: site.name, url: origin + "/",
+      jobTitle: "AI-First Senior Software Engineer",
+      sameAs: [site.links.github, site.links.linkedin, site.links.twitter, site.links.stackoverflow],
+    },
+    publisher: { "@id": origin + "/#person" },
+    isPartOf: { "@type": "WebSite", "@id": origin + "/#website", url: origin + "/", name: site.name },
   };
   const dir = "dist" + page.path;
   await mkdir(dir, { recursive: true });
@@ -25,7 +32,9 @@ for (const page of writing) {
 <link rel="canonical" href="${url}"><link rel="icon" href="/favicon.svg">
 <meta property="og:type" content="article"><meta property="og:url" content="${url}">
 <meta property="og:title" content="${escape(page.title)}"><meta property="og:description" content="${escape(page.intro)}">
-<meta property="og:image" content="${origin}/social.png">
+<meta property="og:image" content="${origin}/social.png"><meta property="og:site_name" content="${site.name}">
+<meta name="author" content="${site.name}"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@aliasghernoor">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
 <style>
 body{background:#faf9f5;color:#22241e;font:1.1rem/1.75 system-ui;margin:auto;max-width:43rem;padding:2rem 6vw 5rem}

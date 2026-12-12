@@ -11,7 +11,7 @@ export default function About() {
         <SectionHeading
           index="01"
           label="About"
-          title="Engineer and product builder"
+          title="AI-first engineer and product builder"
           description="From architecture to growth — focused on products that solve real problems."
         />
 

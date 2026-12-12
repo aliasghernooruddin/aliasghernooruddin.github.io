@@ -1,11 +1,11 @@
 export const site = {
   name: "Aliasgher Nooruddin",
   shortName: "Aliasgher",
-  title: "Senior Software Engineer · SaaS founder",
+  title: "AI-first Senior Software Engineer · SaaS founder",
   headline:
-    "I’m Aliasgher Nooruddin, a Senior Software Engineer who builds scalable systems and SaaS products.",
+    "I’m Aliasgher Nooruddin, an AI-first Senior Software Engineer who builds LLM-powered products and scalable systems.",
   subheadline:
-    "At SWVL, I build backend services for ride matching, fares, and arrival estimates. I also founded Invitease and QuotelyPro.",
+    "At SWVL, I build backend services for ride matching, fares, and arrival estimates. I also founded Invitease and QuotelyPro, and I build with large language models (LLMs) every day.",
   email: "aliasghernooruddin@gmail.com",
   phone: "[redacted]",
   links: {
@@ -22,15 +22,15 @@ export const site = {
 export const about = [
   "At SWVL, I build backend services for ride matching, fare calculation, and arrival time estimates.",
   "I’m also the founder and developer of Invitease. I’m building it to help hosts send personalized WhatsApp invitations, track RSVPs, and remind guests before an event. My other product, QuotelyPro, helps small businesses turn quotes into invoices and track payments.",
-  "I use AI to write and test code while keeping product decisions and system design in my hands.",
+  "I work AI-first: I integrate LLMs into products and use AI to write and test code, while keeping product decisions and system design in my hands.",
 ];
 
 export const expertise = [
   {
-    title: "AI-Powered Applications",
+    title: "AI-First & LLM Engineering",
     description:
-      "Building AI-driven products, integrations, and automation workflows that improve business operations, customer engagement, and productivity.",
-    tags: ["LLM integrations", "Workflow automation", "Practical AI"],
+      "Building AI-driven products with large language models (LLMs): LLM integrations, AI automation workflows, and AI-assisted development that improve operations, customer engagement, and productivity.",
+    tags: ["LLM integrations", "AI workflow automation", "AI-assisted development"],
   },
   {
     title: "SaaS Development",
@@ -228,7 +228,7 @@ export const stack = [
 ];
 
 export const interests = [
-  "Artificial Intelligence",
+  "AI & Large Language Models",
   "SaaS Products",
   "Startup Technology",
   "Business Automation",
@@ -241,7 +241,7 @@ export const interests = [
 export const focus = [
   "Growing freelance & consulting practice",
   "Senior engineering & founding engineer roles",
-  "AI-focused products and services",
+  "AI-first products and LLM-powered services",
   "Business technology & automation consulting",
 ];
 
