@@ -7,7 +7,6 @@ export const site = {
   subheadline:
     "At SWVL, I build backend services for ride matching, fares, and arrival estimates. I founded Invitease and co-founded QuotelyPro, and I build with large language models (LLMs) every day.",
   email: "aliasghernooruddin@gmail.com",
-  phone: "[redacted]",
   links: {
     github: "https://github.com/aliasghernooruddin",
     linkedin: "https://www.linkedin.com/in/aliasgher-nooruddin/",
@@ -15,7 +14,6 @@ export const site = {
     stackoverflow:
       "https://stackoverflow.com/users/10066638/aliasgher-nooruddin",
     email: "mailto:aliasghernooruddin@gmail.com",
-    phone: "tel:[redacted]",
   },
 };
 

@@ -9,7 +9,6 @@ const links = [
   { name: "GitHub", href: site.links.github, description: "Code & open-source projects", external: true },
   { name: "Stack Overflow", href: site.links.stackoverflow, description: "Answers & contributions", external: true },
   { name: "Twitter / X", href: site.links.twitter, description: "@aliasghernoor", external: true },
-  { name: "Phone", href: site.links.phone, description: site.phone, external: false },
 ];
 
 export default function Contact() {
